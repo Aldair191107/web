@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calculadora Laboral - Contaduría</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Calculadora Laboral Profesional - Contaduría</h1>
+
+<div class="card">
+
+<h2>Datos de Entrada</h2>
+
+<label>Salario Diario ($)</label>
+<input type="number" id="salarioDiario"
+placeholder="Ingrese salario diario"
+oninput="calcularAutomaticos()">
+
+<label>Tipo de Jornada</label>
+
+<select id="tipoJornada" onchange="calcularAutomaticos()">
+
+<option value="8">Diurna (8 horas)</option>
+
+<option value="7.5">Mixta (7.5 horas)</option>
+
+<option value="7">Nocturna (7 horas)</option>
+
+</select>
+
+<small class="law-text">
+Se utiliza para determinar el valor por hora.
+</small>
+
+</div>
+
+
+<div class="card">
+
+<h2>Aguinaldo</h2>
+
+<span class="law-text">
+Art. 87 LFT: Los trabajadores tendrán derecho a un aguinaldo anual equivalente a quince días de salario, por lo menos.
+</span>
+
+<div class="result-box" id="resAguinaldo">
+Ingrese el salario para calcular...
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Horas Extras</h2>
+
+<label>Total de horas extras trabajadas</label>
+
+<input type="number" id="totalHrs"
+placeholder="Ej. 10">
+
+<button onclick="calcularExtras()">
+Calcular Horas Extras
+</button>
+
+<div class="result-box" id="resExtras"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Prima Vacacional</h2>
+
+<label>Años de antigüedad</label>
+
+<input type="number" id="antiguedad"
+placeholder="Años cumplidos">
+
+<button onclick="calcularVacaciones()">
+Calcular Prima
+</button>
+
+<div class="result-box" id="resVacaciones"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Imprimir Ticket</h2>
+
+<button onclick="imprimirTicket()">
+Imprimir Ticket
+</button>
+
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
